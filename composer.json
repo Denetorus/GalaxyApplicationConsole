@@ -1,0 +1,19 @@
+{
+  "name": "denetorus/galaxy-application-console",
+  "description": "Runs PHP controller actions from a command line. The selected controller receives parsed arguments and options.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.4",
+    "denetorus/galaxy-result": "^0.3.0",
+    "denetorus/galaxy-application": "^0.1.0",
+    "denetorus/galaxy-logging": "^0.3.0",
+    "denetorus/galaxy-routing": "^0.2.0",
+    "denetorus/galaxy-validation": "^0.3.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Galaxy\\ApplicationConsole\\": "src/"
+    }
+  }
+}
