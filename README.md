@@ -6,7 +6,7 @@ Runs PHP controller actions from a command line. The selected controller receive
 
 ## Getting started
 
-Requires PHP 8.4 or newer. Install after this version is published
+Requires PHP 8.4 or newer. Install version **0.1.0** from [Packagist](https://packagist.org/packages/denetorus/galaxy-application-console).
 
 ```sh
 composer require denetorus/galaxy-application-console:0.1.0
